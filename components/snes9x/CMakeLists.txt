@@ -15,5 +15,7 @@ target_compile_options(${COMPONENT_LIB} PRIVATE
     -DRIGHTSHIFT_IS_SAR
     -DFAST_LSB_WORD_ACCESS
     -DNO_ZERO_LUT
-    -O2
+    -fjump-tables
+    -ftree-switch-conversion
+    -O3
 )
